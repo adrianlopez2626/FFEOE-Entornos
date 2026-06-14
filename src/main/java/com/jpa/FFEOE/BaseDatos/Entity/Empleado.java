@@ -22,6 +22,15 @@ public class Empleado {
     private long DNI;
     private String departamento;
 
+
+    public Empleado(long id, String nombre, String apellido, long DNI, String departamento) {
+        this.id = id;
+        this.nombre = nombre;
+        this.apellido = apellido;
+        this.DNI = DNI;
+        this.departamento = departamento;
+    }
+
     @OneToMany(targetEntity = CambioToner.class, fetch = FetchType.LAZY)
     private List<CambioToner> Cambiotoner;
 
